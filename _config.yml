@@ -4,7 +4,6 @@ remote_theme: dieghernan/chulapa2
 # Site identity and SEO
 lang: en-US
 title: spain-munic-bot
-title_separator: "|"
 subtitle: Maps of Spanish municipalities generated with R
 description: R-generated maps of buildings and urban growth in Spanish municipalities,
   with an archive of the spain-munic-bot project.
@@ -30,31 +29,31 @@ author:
   location: Madrid, Spain
   x_handle: dhernangomez
   links:
-  - url: https://x.com/dhernangomez
-    icon: fab fa-square-x-twitter
-    label: Twitter/X
-  - url: https://fosstodon.org/@dhernangomez
-    icon: fa-brands fa-mastodon
-    label: Mastodon
-  - url: https://bsky.app/profile/dieghernan.bsky.social
-    icon: fa-brands fa-square-bluesky
-    label: Bluesky
-  - url: https://github.com/dieghernan/
-    icon: fab fa-github
-    label: GitHub
-  - url: https://stackoverflow.com/users/7877917/dieghernan
-    icon: fab fa-stack-overflow
-    label: Stack Overflow
-  - url: https://orcid.org/0000-0001-8457-4658
-    icon: fa-brands fa-orcid
-    label: ORCID
+    - url: https://x.com/dhernangomez
+      icon: bi bi-twitter-x
+      label: Twitter/X
+    - url: https://fosstodon.org/@dhernangomez
+      icon: bi bi-mastodon
+      label: Mastodon
+    - url: https://bsky.app/profile/dieghernan.bsky.social
+      icon: bi bi-bluesky
+      label: Bluesky
+    - url: https://github.com/dieghernan/
+      icon: bi bi-github
+      label: GitHub
+    - url: https://stackoverflow.com/users/7877917/dieghernan
+      icon: bi bi-stack-overflow
+      label: Stack Overflow
+    - url: https://orcid.org/0000-0001-8457-4658
+      icon: fa-brands fa-orcid
+      label: ORCID
 publisher:
   type: Person
   name: dieghernan
   url: https://dieghernan.github.io/
   image: https://dieghernan.github.io/assets/img/site/avatar.png
 
-# Icons. Font Awesome Free covers the ORCID, R and blog icons.
+# Icons. Font Awesome Free provides the ORCID icon, missing from Bootstrap Icons.
 fa_version: 7
 
 # Analytics
@@ -66,23 +65,26 @@ navbar:
   brand:
     title: "🤖 spain-munic-bot"
   nav:
-  - title: <i class="fab fa-github me-1" aria-hidden="true"></i><span class="visually-hidden">GitHub
-      repo of this project</span>
+  - title: <i class="bi bi-github me-1" aria-hidden="true"></i><span
+      class="visually-hidden">GitHub repository</span>
     url: https://github.com/dieghernan/spain-munic-bot
 footer:
   links:
-  - label: Stack Overflow
-    icon: fab fa-stack-overflow
-    url: https://stackoverflow.com/users/7877917/dieghernan
-  - label: GitHub
-    icon: fab fa-github
-    url: https://github.com/dieghernan/
-  - label: Blog
-    icon: fas fa-blog
-    url: https://dieghernan.github.io/
-  - label: RPubs
-    icon: fab fa-r-project
-    url: https://rpubs.com/dieghernan
+    - label: Blog
+      icon: bi bi-journal-text
+      url: https://dieghernan.github.io/
+    - label: GitHub
+      icon: bi bi-github
+      url: https://github.com/dieghernan/
+    - label: Twitter/X
+      icon: bi bi-twitter-x
+      url: https://x.com/dhernangomez
+    - label: Mastodon
+      icon: bi bi-mastodon
+      url: https://fosstodon.org/@dhernangomez
+    - label: Bluesky
+      icon: bi bi-bluesky
+      url: https://bsky.app/profile/dieghernan.bsky.social
 
 # Appearance
 chulapa-skin:

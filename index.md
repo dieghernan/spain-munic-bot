@@ -11,7 +11,7 @@ subtitle: Maps of Spanish municipalities generated with R
 excerpt: An archive of R-generated maps of buildings and urban growth in Spanish municipalities. Automated posting is disabled.
 project_links:
     - url: https://github.com/dieghernan/spain-munic-bot/
-      icon: fab fa-github my-3
+      icon: bi bi-github
       label: View on GitHub
 ---
 
