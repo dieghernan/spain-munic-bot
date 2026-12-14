@@ -116,8 +116,6 @@ exclude:
 - spainmunic_dashboard/
 - AGENTS.md
 - "*.Rproj"
-- assets/icons/README.md
-- assets/icons/html_code.html
 plugins:
 - jekyll-remote-theme
 - jekyll-github-metadata
