@@ -1,12 +1,10 @@
 ---
 ---
-@charset "utf-8";
-
-// Reset img for badges
-.badges img {
-  max-width: none;
-  height: auto;
+// Keep the README badges inline. The theme centers each article image on
+// its own line through `article img:not([class])`, so match that selector.
+.badges img:not([class]) {
   display: inline-block;
+  max-inline-size: none;
   margin: 0;
   border-radius: 0;
 }

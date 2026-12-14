@@ -1,9 +1,10 @@
 # Site configuration
-remote_theme: dieghernan/chulapa
+remote_theme: dieghernan/chulapa2
 
 # Site identity and SEO
-locale: en-US
+lang: en-US
 title: spain-munic-bot
+title_separator: "|"
 subtitle: Maps of Spanish municipalities generated with R
 description: R-generated maps of buildings and urban growth in Spanish municipalities,
   with an archive of the spain-munic-bot project.
@@ -13,13 +14,13 @@ repository: dieghernan/spain-munic-bot
 timezone: Europe/Madrid
 
 # Sharing images
-og_image: https://dieghernan.github.io/spain-munic-bot/assets/img/social-preview.jpg
-og_image_alt: spain-munic-bot. Spanish municipalities, building by building.
+social_image: https://dieghernan.github.io/spain-munic-bot/assets/img/social-preview.jpg
+social_image_alt: spain-munic-bot. Spanish municipalities, building by building.
   Map of Málaga buildings colored by construction period on a black background.
-og_image_width: 1200
-og_image_height: 630
-og_image_type: image/jpeg
-twitter_site: spainmunic
+social_image_width: 1200
+social_image_height: 630
+social_image_type: image/jpeg
+x_handle: spainmunic
 
 # Author and publisher
 author:
@@ -27,6 +28,7 @@ author:
   url: https://dieghernan.github.io/
   avatar: https://dieghernan.github.io/assets/img/site/avatar.png
   location: Madrid, Spain
+  x_handle: dhernangomez
   links:
   - url: https://x.com/dhernangomez
     icon: fab fa-square-x-twitter
@@ -52,6 +54,9 @@ publisher:
   url: https://dieghernan.github.io/
   image: https://dieghernan.github.io/assets/img/site/avatar.png
 
+# Icons. Font Awesome Free covers the ORCID, R and blog icons.
+fa_version: 7
+
 # Analytics
 gtag_id: G-CZM7V4KRH5
 
@@ -61,7 +66,8 @@ navbar:
   brand:
     title: "🤖 spain-munic-bot"
   nav:
-  - title: <i class="fab fa-github mr-1" aria-hidden="true"></i><span class="d-none">GitHub</span><span class="sr-only">GitHub repo of this project</span>
+  - title: <i class="fab fa-github me-1" aria-hidden="true"></i><span class="visually-hidden">GitHub
+      repo of this project</span>
     url: https://github.com/dieghernan/spain-munic-bot
 footer:
   links:
@@ -93,34 +99,29 @@ defaults:
     show_sociallinks: true
 include:
 - _pages
-incremental: false
+# Source material, not published content. Jekyll already leaves out the
+# Gemfile, its lockfile, vendor/bundle and dotfiles.
 exclude:
 - scripts
 - README.md
-- Gemfile
 - vendor
 - index.Rmd
 - R/
 - renv/
+- renv.lock
 - data/
 - LICENSE
 - spainmunic_dashboard/
 - AGENTS.md
-- Gemfile.lock
-- ".bundle"
+- "*.Rproj"
+- assets/icons/README.md
+- assets/icons/html_code.html
 plugins:
 - jekyll-remote-theme
 - jekyll-github-metadata
 - jekyll-include-cache
 - jekyll-sitemap
+# Dart Sass compiles the theme stylesheets and assets/css/custom.scss.
 sass:
-  sass_dir: _sass
   style: compressed
-  quiet_deps: true
-  silence_deprecations:
-  - import
-  - global-builtin
-  - color-functions
-  - abs-percent
-  - function-units
-  - if-function
+  sourcemap: never # Without it, Jekyll also publishes a .map file per stylesheet.

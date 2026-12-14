@@ -1,17 +1,17 @@
 ---
 layout: default
 title: spain-munic-bot
-og_image: https://dieghernan.github.io/spain-munic-bot/assets/img/social-preview.jpg
-og_image_alt: spain-munic-bot. Spanish municipalities, building by building.
+social_image: https://dieghernan.github.io/spain-munic-bot/assets/img/social-preview.jpg
+social_image_alt: spain-munic-bot. Spanish municipalities, building by building.
   Map of Málaga buildings colored by construction period on a black background.
-og_image_width: 1200
-og_image_height: 630
-og_image_type: image/jpeg
+social_image_width: 1200
+social_image_height: 630
+social_image_type: image/jpeg
 subtitle: Maps of Spanish municipalities generated with R
 excerpt: An archive of R-generated maps of buildings and urban growth in Spanish municipalities. Automated posting is disabled.
 project_links:
     - url: https://github.com/dieghernan/spain-munic-bot/
-      icon: fab fa-github my-2
+      icon: fab fa-github my-3
       label: View on GitHub
 ---
 
@@ -26,7 +26,7 @@ project_links:
 [![ko-fi](https://img.shields.io/badge/buy%20me%20a%20coffee-donate-yellow.svg)](https://ko-fi.com/dieghernan)
 </div>
 
-<div class="text-center my-3">
+<div class="text-center my-5">
 <a href="https://twitter.com/spainmunic?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-size="large" data-show-count="false">Follow @spainmunic</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </div>
 
