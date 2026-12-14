@@ -7,19 +7,19 @@
   xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>spain-munic-bot | Maps of Spanish municipalities generated with R</title>
-    <generator>(c) Chulapa Jekyll Theme RSS generator</generator>
-    <link>https://dieghernan.github.io/spain-munic-bot</link>
+    <generator>chulapa2</generator>
+    <link>https://dieghernan.github.io/spain-munic-bot/</link>
     <description>R-generated maps of buildings and urban growth in Spanish municipalities, with an archive of the spain-munic-bot project.</description>
     <language>en-US</language>
     <copyright>(c) 2026, dieghernan</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 06:19:24 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:40:08 +0100</lastBuildDate>
     <category>blog</category>
     <ttl>60</ttl>
     <atom:link href="https://dieghernan.github.io/spain-munic-bot/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <title>spain-munic-bot | Maps of Spanish municipalities generated with R</title>
       <url>https://dieghernan.github.io/spain-munic-bot/assets/img/social-preview.jpg</url>
-      <link>https://dieghernan.github.io/spain-munic-bot</link>
+      <link>https://dieghernan.github.io/spain-munic-bot/</link>
       <description>R-generated maps of buildings and urban growth in Spanish municipalities, with an archive of the spain-munic-bot project.</description>
     </image>
     
