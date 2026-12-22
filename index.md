@@ -32,8 +32,10 @@ project_links:
 
 This project generated maps of buildings in Spanish municipalities, inspired
 by Dominic Royé’s [urban-growth visualizations](https://dominicroye.github.io/en/2019/visualize-urban-growth/).
-Automated posting is currently disabled. The last public output record is
-dated May 17, 2022.
+
+**Automated posting is disabled.** The last public output record is dated
+May 17, 2022.
+{: .callout-important role="note" aria-label="Important"}
 
 <a class="twitter-timeline" data-height="550" data-theme="dark" href="https://twitter.com/spainmunic?ref_src=twsrc%5Etfw">Tweets by spainmunic</a>
 

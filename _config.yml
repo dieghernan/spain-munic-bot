@@ -45,16 +45,13 @@ author:
       icon: bi bi-stack-overflow
       label: Stack Overflow
     - url: https://orcid.org/0000-0001-8457-4658
-      icon: fa-brands fa-orcid
+      icon: icon-orcid
       label: ORCID
 publisher:
   type: Person
   name: dieghernan
   url: https://dieghernan.github.io/
   image: https://dieghernan.github.io/assets/img/site/avatar.png
-
-# Icons. Font Awesome Free provides the ORCID icon, missing from Bootstrap Icons.
-fa_version: 7
 
 # Analytics
 gtag_id: G-CZM7V4KRH5

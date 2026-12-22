@@ -8,3 +8,16 @@
   margin: 0;
   border-radius: 0;
 }
+
+// ORCID's official iD icon, unaltered: its brand guidelines ask for the
+// original colors and at least 16px.
+// https://info.orcid.org/brand-guidelines/
+.icon-orcid {
+  display: inline-block;
+  inline-size: max(1em, 16px);
+  block-size: max(1em, 16px);
+  // Centered on the 1em icons next to it.
+  vertical-align: calc((1em - max(1em, 16px)) / 2 - 0.125em);
+  background: url("../img/orcid.svg") center / contain no-repeat;
+  forced-color-adjust: none;
+}
