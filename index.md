@@ -27,7 +27,7 @@ project_links:
 </div>
 
 <div class="text-center my-5">
-<a href="https://twitter.com/spainmunic?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-size="large" data-show-count="false">Follow @spainmunic</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<a href="https://x.com/spainmunic" class="btn btn-outline theme-primary"><i class="bi bi-twitter-x me-1" aria-hidden="true"></i>@spainmunic on X</a>
 </div>
 
 This project generated maps of buildings in Spanish municipalities, inspired
@@ -36,8 +36,6 @@ by Dominic Royé’s [urban-growth visualizations](https://dominicroye.github.io
 **Automated posting is disabled.** The last public output record is dated
 May 17, 2022.
 {: .callout-important role="note" aria-label="Important"}
-
-<a class="twitter-timeline" data-height="550" data-theme="dark" href="https://twitter.com/spainmunic?ref_src=twsrc%5Etfw">Tweets by spainmunic</a>
 
 ## Buildings
 
@@ -71,11 +69,11 @@ services and publishing APIs may have changed since the maps were generated.
 -   Based on
 
     -   [italiancomuni](https://twitter.com/italiancomuni), by
-        [\@espinielli](https://github.com/espinielli).
+        [@espinielli](https://github.com/espinielli).
 
 -   Automation:
 
-    -   **GitHub Actions** based on [\@espinielli](https://github.com/espinielli)'s
+    -   **GitHub Actions** based on [@espinielli](https://github.com/espinielli)'s
         [GitHub Repo](https://github.com/espinielli/italian-comuni-bot).
 
 -   Sources:
@@ -89,7 +87,7 @@ The original entry point is shown below. It invokes the map-generation and
 Twitter publishing code. Review its configuration, dependencies and API
 credentials before running it. The command can publish posts.
 
-        $ Rscript R/trigger.R
+    $ Rscript R/trigger.R
 
 The entry point attempts to run R/01_create_map.R three times per invocation.
 Each successful run can publish a map and update the local log.

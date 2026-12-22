@@ -46,7 +46,7 @@ author:
       label: Stack Overflow
     - url: https://orcid.org/0000-0001-8457-4658
       icon: icon-orcid
-      label: ORCID
+      label: ORCID (unauthenticated)
 publisher:
   type: Person
   name: dieghernan

@@ -9,9 +9,9 @@
   border-radius: 0;
 }
 
-// ORCID's official iD icon, unaltered: its brand guidelines ask for the
-// original colors and at least 16px.
-// https://info.orcid.org/brand-guidelines/
+// ORCID's official icon for iDs that were typed in rather than authenticated,
+// unaltered and at least 16px, as its display guidelines ask.
+// https://info.orcid.org/documentation/integration-guide/orcid-id-display-guidelines/
 .icon-orcid {
   display: inline-block;
   inline-size: max(1em, 16px);
