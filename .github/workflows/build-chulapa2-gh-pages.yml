@@ -1,4 +1,4 @@
-name: Deploy Chulapa Jekyll site to Pages
+name: Deploy chulapa2 Jekyll site to Pages
 
 on:
   push:
