@@ -8,6 +8,7 @@ social_image_width: 1200
 social_image_height: 630
 social_image_type: image/jpeg
 subtitle: Maps of Spanish municipalities generated with R
+show_sidetoc: true
 excerpt: An archive of R-generated maps of buildings and urban growth in Spanish municipalities. Automated posting is disabled.
 project_links:
     - url: https://github.com/dieghernan/spain-munic-bot/
@@ -22,7 +23,6 @@ project_links:
 ![progress](https://img.shields.io/badge/dynamic/json?label=progress&query=progress&url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json)
 ![last-visited](https://img.shields.io/badge/dynamic/json?label=last%20visited&query=lastseen&url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json&style=social)
 ![last-tweet](https://img.shields.io/badge/dynamic/json?label=last%20tweet&query=lasttweet&url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json&style=social&logo=twitter)
-![Followers](https://img.shields.io/twitter/follow/spainmunic?label=Followers&style=social)
 [![ko-fi](https://img.shields.io/badge/buy%20me%20a%20coffee-donate-yellow.svg)](https://ko-fi.com/dieghernan)
 </div>
 
@@ -31,7 +31,7 @@ project_links:
 </div>
 
 This project generated maps of buildings in Spanish municipalities, inspired
-by Dominic Royé’s [urban-growth visualizations](https://dominicroye.github.io/en/2019/visualize-urban-growth/).
+by Dominic Royé’s [urban-growth visualizations](https://dominicroye.github.io/blog/visualize-urban-growth/).
 
 **Automated posting is disabled.** The last public output record is dated
 May 17, 2022.
@@ -41,11 +41,11 @@ May 17, 2022.
 
 Example: buildings in Málaga grouped by construction period.
 
-![Buildings in Málaga colored by construction period, with a locator map of Spain.]({{ '/assets/img/sample.png' | relative_url }})
+[![Buildings in Málaga colored by construction period, with a locator map of Spain.]({{ '/assets/img/sample.png' | relative_url }})]({{ '/assets/img/sample.png' | relative_url }}){: data-photoswipe="image"}
 
 ## Project journey
 
-![Map of municipalities visited by the bot: 7,536 of 7,608, or 99.05%, in the saved project record.]({{ '/assets/img/journey.png' | relative_url }})
+[![Map of municipalities visited by the bot: 7,536 of 7,608, or 99.05%, in the saved project record.]({{ '/assets/img/journey.png' | relative_url }})]({{ '/assets/img/journey.png' | relative_url }}){: data-photoswipe="image"}
 
 Browse the [generated-map records](https://github.com/dieghernan/spain-munic-bot/blob/main/assets/datalog.csv).
 
@@ -57,7 +57,7 @@ Core packages used in the project are:
 -   [**mapSpain**](https://ropenspain.github.io/mapSpain/) for the location of the
     municipalities.
 -   [**ggplot2**](https://ggplot2.tidyverse.org/) for plotting.
--   [**rtweet**](https://docs.ropensci.org/rtweet/) for posting.
+-   [**rtweet**](https://github.com/ropensci-archive/rtweet) for posting.
 
 Other packages include **sf**, **dplyr** and supporting tools.
 

@@ -4,7 +4,6 @@
 ![progress](https://img.shields.io/badge/dynamic/json?label=progress&query=progress&url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json)
 ![last-visited](https://img.shields.io/badge/dynamic/json?label=last%20visited&query=lastseen&url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json&style=social)
 ![last-tweet](https://img.shields.io/badge/dynamic/json?label=last%20tweet&query=lasttweet&url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json&style=social&logo=twitter)
-![Followers](https://img.shields.io/twitter/follow/spainmunic?label=Followers&style=social)
 [![ko-fi](https://img.shields.io/badge/buy%20me%20a%20coffee-donate-yellow.svg)](https://ko-fi.com/dieghernan)
 
 ## A Twitter bot written in **R**
@@ -24,7 +23,7 @@ currently disabled. The last public output record is dated May 17, 2022.
 
 The project maps the urban growth of Spanish cities, based on the works of
 **Dominic Royé:** [Visualize urban
-growth](https://dominicroye.github.io/en/2019/visualize-urban-growth/)
+growth](https://dominicroye.github.io/blog/visualize-urban-growth/)
 
 ![Buildings in Málaga colored by construction period, with a locator map of Spain.](assets/img/sample.png)
 
@@ -42,7 +41,7 @@ Core packages used in the project are:
 -   [**mapSpain**](https://ropenspain.github.io/mapSpain/) for the location of the
     municipalities.
 -   [**ggplot2**](https://ggplot2.tidyverse.org/) for plotting.
--   [**rtweet**](https://docs.ropensci.org/rtweet/) for posting.
+-   [**rtweet**](https://github.com/ropensci-archive/rtweet) for posting.
 
 Other packages include **sf**, **dplyr** and supporting tools.
 
