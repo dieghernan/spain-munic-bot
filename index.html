@@ -159,7 +159,7 @@
         </div>
       </nav>
     </header>
-    <main class="h-entry" id="chulapa-content" tabindex="-1">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/spain-munic-bot/" hidden>https://dieghernan.github.io/spain-munic-bot/</a>
       <data class="u-photo u-featured" value="https://dieghernan.github.io/spain-munic-bot/assets/img/social-preview.jpg" hidden></data>
       <span class="p-author h-card" hidden>
@@ -200,7 +200,7 @@
           </div>
         </div>
         <div class="row justify-content-center">
-          <article class="lg:col-8 py-5">
+          <article class="lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <h2 id="about-the-project" aria-label="About the project">About the project<a href="#about-the-project" class="chulapa-heading-anchor" title="Permalink to About the project"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to About the project</span></a></h2>
 
@@ -209,7 +209,6 @@
 <img src="https://img.shields.io/badge/dynamic/json?label=progress&amp;query=progress&amp;url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json" alt="progress" />
 <img src="https://img.shields.io/badge/dynamic/json?label=last%20visited&amp;query=lastseen&amp;url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json&amp;style=social" alt="last-visited" />
 <img src="https://img.shields.io/badge/dynamic/json?label=last%20tweet&amp;query=lasttweet&amp;url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json&amp;style=social&amp;logo=twitter" alt="last-tweet" />
-<img src="https://img.shields.io/twitter/follow/spainmunic?label=Followers&amp;style=social" alt="Followers" />
 <a href="https://ko-fi.com/dieghernan"><img src="https://img.shields.io/badge/buy%20me%20a%20coffee-donate-yellow.svg" alt="ko-fi" /></a></p>
 </div>
 
@@ -218,7 +217,7 @@
 </div>
 
 <p>This project generated maps of buildings in Spanish municipalities, inspired
-by Dominic Royé’s <a href="https://dominicroye.github.io/en/2019/visualize-urban-growth/">urban-growth visualizations</a>.</p>
+by Dominic Royé’s <a href="https://dominicroye.github.io/blog/visualize-urban-growth/">urban-growth visualizations</a>.</p>
 
 <p class="callout-important" role="note" aria-label="Important"><strong>Automated posting is disabled.</strong> The last public output record is dated
 May 17, 2022.</p>
@@ -227,11 +226,11 @@ May 17, 2022.</p>
 
 <p>Example: buildings in Málaga grouped by construction period.</p>
 
-<p><img src="/spain-munic-bot/assets/img/sample.png" alt="Buildings in Málaga colored by construction period, with a locator map of Spain." /></p>
+<p><a href="/spain-munic-bot/assets/img/sample.png" data-photoswipe="image"><img src="/spain-munic-bot/assets/img/sample.png" alt="Buildings in Málaga colored by construction period, with a locator map of Spain." /></a></p>
 
 <h2 id="project-journey" aria-label="Project journey">Project journey<a href="#project-journey" class="chulapa-heading-anchor" title="Permalink to Project journey"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Project journey</span></a></h2>
 
-<p><img src="/spain-munic-bot/assets/img/journey.png" alt="Map of municipalities visited by the bot: 7,536 of 7,608, or 99.05%, in the saved project record." /></p>
+<p><a href="/spain-munic-bot/assets/img/journey.png" data-photoswipe="image"><img src="/spain-munic-bot/assets/img/journey.png" alt="Map of municipalities visited by the bot: 7,536 of 7,608, or 99.05%, in the saved project record." /></a></p>
 
 <p>Browse the <a href="https://github.com/dieghernan/spain-munic-bot/blob/main/assets/datalog.csv">generated-map records</a>.</p>
 
@@ -244,7 +243,7 @@ May 17, 2022.</p>
   <li><a href="https://ropenspain.github.io/mapSpain/"><strong>mapSpain</strong></a> for the location of the
 municipalities.</li>
   <li><a href="https://ggplot2.tidyverse.org/"><strong>ggplot2</strong></a> for plotting.</li>
-  <li><a href="https://docs.ropensci.org/rtweet/"><strong>rtweet</strong></a> for posting.</li>
+  <li><a href="https://github.com/ropensci-archive/rtweet"><strong>rtweet</strong></a> for posting.</li>
 </ul>
 
 <p>Other packages include <strong>sf</strong>, <strong>dplyr</strong> and supporting tools.</p>
@@ -295,6 +294,25 @@ Each successful run can publish a map and update the local log.</p>
 
             </div>
           </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>On this page
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">On this page</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close the table of contents"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Side table of contents">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#about-the-project" class="nav-link">About the project</a></li><li class="nav-item d-block"><a href="#buildings" class="nav-link">Buildings</a></li><li class="nav-item d-block"><a href="#project-journey" class="nav-link">Project journey</a></li><li class="nav-item d-block"><a href="#r-packages" class="nav-link"><strong>R</strong> packages</a></li><li class="nav-item d-block"><a href="#credits" class="nav-link">Credits</a></li><li class="nav-item d-block"><a href="#original-execution-workflow" class="nav-link">Original execution workflow</a></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
         </div>
       </div>
     </main>
@@ -324,6 +342,16 @@ Each successful run can publish a map and update the local log.</p>
     <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
             integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script type="module" src="https://dieghernan.github.io/spain-munic-bot/assets/js/navbar.js"></script>
+    <script type="module" src="https://dieghernan.github.io/spain-munic-bot/assets/js/chulapa_photoswipe.js" data-chulapa-photoswipe
+            data-viewer-label="Image gallery"
+            data-viewer-image="Image viewer"
+            data-viewer-open-number="Open image %number%"
+            data-viewer-close="Close"
+            data-viewer-zoom="Zoom"
+            data-viewer-previous="Previous"
+            data-viewer-next="Next"
+            data-viewer-error="The image cannot be loaded."></script>
+    <script type="module" src="https://dieghernan.github.io/spain-munic-bot/assets/js/sidetoc.js"></script>
     <script type="module" src="https://dieghernan.github.io/spain-munic-bot/assets/js/clipboard/chulapa_clipboard.js" data-chulapa-clipboard
             data-label="Copy code to clipboard"
             data-copied="Copied!"
