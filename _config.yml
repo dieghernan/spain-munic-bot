@@ -103,22 +103,14 @@ include:
 exclude:
 - scripts
 - README.md
-- vendor
-- index.Rmd
 - R/
 - renv/
 - renv.lock
 - data/
 - LICENSE
-- spainmunic_dashboard/
 - AGENTS.md
 - "*.Rproj"
-# Files the R scripts or the repository use and no page links to. Name the
-# fonts one by one: excluding assets/fonts would drop the theme's too.
-- assets/fonts/IbarraRealNova*
-- assets/fonts/OFL.txt
-- assets/fonts/README.txt
-- assets/img/sample[234].png
+# Files the R scripts use and no page links to.
 - assets/all.csv
 - assets/datalog.csv
 - assets/overridetemp.csv
