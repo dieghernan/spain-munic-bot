@@ -118,7 +118,6 @@ exclude:
 - assets/fonts/IbarraRealNova*
 - assets/fonts/OFL.txt
 - assets/fonts/README.txt
-- assets/icons/apple-touch-icon-*
 - assets/img/sample[234].png
 - assets/all.csv
 - assets/datalog.csv
