@@ -1,19 +1,32 @@
 {
     "name": "spainmunic",
     "short_name": "spainmunic",
+    "description": "Maps of Spanish municipalities generated with R.",
+    "lang": "en-US",
+    "id": "/spain-munic-bot/",
+    "start_url": "/spain-munic-bot/",
+    "scope": "/spain-munic-bot/",
+    "display": "standalone",
+    "theme_color": "#000000",
+    "background_color": "#ffffff",
     "icons": [
         {
-            "src": "https://dieghernan.github.io/spain-munic-bot/assets/icons/android-chrome-192x192.png",
+            "src": "/spain-munic-bot/assets/icons/android-chrome-192x192.png",
             "sizes": "192x192",
-            "type": "image/png"
+            "type": "image/png",
+            "purpose": "any"
         },
         {
-            "src": "https://dieghernan.github.io/spain-munic-bot/assets/icons/android-chrome-512x512.png",
+            "src": "/spain-munic-bot/assets/icons/android-chrome-512x512.png",
             "sizes": "512x512",
-            "type": "image/png"
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/spain-munic-bot/assets/icons/maskable-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
         }
-    ],
-    "theme_color": "#ffffff",
-    "background_color": "#ffffff",
-    "display": "standalone"
+    ]
 }
