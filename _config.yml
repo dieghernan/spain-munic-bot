@@ -85,7 +85,6 @@ footer:
 
 # Appearance
 chulapa-skin:
-  autothemer: true
   skin: twitter-lights-out
 
 # Content and build settings
@@ -114,6 +113,8 @@ exclude:
 - assets/all.csv
 - assets/datalog.csv
 - assets/overridetemp.csv
+# The repository's social preview, set in GitHub.
+- assets/img/github-preview.jpg
 plugins:
 - jekyll-remote-theme
 - jekyll-github-metadata

@@ -45,7 +45,7 @@ Example: buildings in Málaga grouped by construction period.
 
 ## Project journey
 
-[![Map of municipalities visited by the bot: 7,536 of 7,608, or 99.05%, in the saved project record.]({{ '/assets/img/journey.png' | relative_url }})]({{ '/assets/img/journey.png' | relative_url }}){: data-photoswipe="image"}
+[![Map of municipalities visited by the bot: 7,536 of 7,608, or 99.05%, in the saved project record.]({{ '/assets/img/journey-small.webp' | relative_url }})]({{ '/assets/img/journey.png' | relative_url }}){: data-photoswipe="image"}
 
 Browse the [generated-map records](https://github.com/dieghernan/spain-munic-bot/blob/main/assets/datalog.csv).
 
