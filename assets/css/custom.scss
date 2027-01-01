@@ -1,17 +1,5 @@
 ---
 ---
-// Keep the README badges inline. The theme centers each article image on
-// its own line through `article img:not([class])`, so match that selector.
-.badges img:not([class]) {
-  display: inline-block;
-  max-inline-size: 100%;
-  // Keep the reserved space when a status badge changes its text.
-  block-size: 20px;
-  object-fit: contain;
-  margin: 0;
-  border-radius: 0;
-}
-
 // ORCID's official icon for iDs that were typed in rather than authenticated,
 // unaltered and at least 16px, as its display guidelines ask.
 // https://info.orcid.org/documentation/integration-guide/orcid-id-display-guidelines/

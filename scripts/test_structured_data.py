@@ -1,5 +1,6 @@
 """Validate project JSON-LD after building the Jekyll site."""
 
+from datetime import datetime
 import json
 from pathlib import Path
 import re
@@ -15,6 +16,17 @@ def schemas():
 
 
 class StructuredDataTests(unittest.TestCase):
+    def test_archive_summary_matches_the_last_saved_post(self):
+        record = json.loads((ROOT / "assets/lasttweet.json").read_text(encoding="utf-8"))
+        html = (ROOT / "_site/index.html").read_text(encoding="utf-8")
+        note = re.search(r'<p [^>]*role="note"[^>]*>(.*?)</p>', html, re.S)
+        self.assertIsNotNone(note)
+        summary = note.group(1)
+        self.assertIn(record["progress"][0], summary)
+        self.assertIn(record["lastseen"][0], summary)
+        posted = datetime.fromisoformat(re.search(r'<time datetime="([^"]+)"', summary)[1])
+        self.assertEqual(posted.isoformat(" ")[:19], record["lasttweet"][0][:19])
+
     def test_software_is_archived_r_code_with_its_own_identity(self):
         blocks = schemas()
         code, = [item for item in blocks if item.get("@type") == "SoftwareSourceCode"]

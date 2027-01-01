@@ -18,24 +18,18 @@ project_links:
 
 ## About the project
 
-<div markdown="1" class="badges">
-[![Site deployment](https://github.com/dieghernan/spain-munic-bot/actions/workflows/build-chulapa2-gh-pages.yml/badge.svg){: width="275" height="20"}](https://github.com/dieghernan/spain-munic-bot/actions/workflows/build-chulapa2-gh-pages.yml)
-![progress](https://img.shields.io/badge/dynamic/json?label=progress&query=progress&url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json){: width="110" height="20"}
-![last-visited](https://img.shields.io/badge/dynamic/json?label=last%20visited&query=lastseen&url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json&style=social){: width="197" height="20"}
-![last-tweet](https://img.shields.io/badge/dynamic/json?label=last%20tweet&query=lasttweet&url=https://dieghernan.github.io/spain-munic-bot/assets/lasttweet.json&style=social&logo=twitter){: width="217" height="20"}
-[![ko-fi](https://img.shields.io/badge/buy%20me%20a%20coffee-donate-yellow.svg){: width="146" height="20"}](https://ko-fi.com/dieghernan)
-</div>
-
-<div class="text-center my-5">
-<a href="https://x.com/spainmunic" class="btn btn-outline theme-primary"><i class="bi bi-twitter-x me-1" aria-hidden="true"></i>@spainmunic on X</a>
-</div>
-
 This project generated maps of buildings in Spanish municipalities, inspired
 by Dominic Royé’s [urban-growth visualizations](https://dominicroye.github.io/blog/visualize-urban-growth/).
 
-**Automated posting is disabled.** The last public output record is dated
-May 17, 2022.
+**Automated posting is disabled.** The bot mapped 7,536 of 7,608 municipalities
+(99.05%). Its last post featured Porzuna, Ciudad Real, on
+<time datetime="2022-05-17T10:34:30+02:00">May 17, 2022 at 10:34:30 CEST</time>.
 {: .callout-important role="note" aria-label="Important"}
+
+<div class="d-flex flex-wrap justify-content-center align-items-center gap-3 my-5">
+  <a href="https://x.com/spainmunic" class="btn btn-outline theme-primary"><i class="bi bi-twitter-x me-1" aria-hidden="true"></i>@spainmunic on X</a>
+  <a href="https://ko-fi.com/dieghernan" class="btn btn-outline theme-primary"><i class="bi bi-cup-hot me-1" aria-hidden="true"></i>Buy me a coffee on Ko-fi</a>
+</div>
 
 ## Buildings
 
@@ -91,3 +85,5 @@ credentials before running it. The command can publish posts.
 
 The entry point attempts to run R/01_create_map.R three times per invocation.
 Each successful run can publish a map and update the local log.
+
+[![View the site deployment workflow on GitHub](https://github.com/dieghernan/spain-munic-bot/actions/workflows/build-chulapa2-gh-pages.yml/badge.svg){: .img-fluid width="275" height="20"}](https://github.com/dieghernan/spain-munic-bot/actions/workflows/build-chulapa2-gh-pages.yml){: .d-inline-block .py-2}
