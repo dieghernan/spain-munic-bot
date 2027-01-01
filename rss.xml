@@ -12,7 +12,7 @@
     <description>R-generated maps of buildings and urban growth in Spanish municipalities, with an archive of the spain-munic-bot project.</description>
     <language>en-US</language>
     <copyright>(c) 2027, dieghernan</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 11:15:54 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:06:30 +0100</lastBuildDate>
     <category>blog</category>
     <ttl>60</ttl>
     <atom:link href="https://dieghernan.github.io/spain-munic-bot/rss.xml" rel="self" type="application/rss+xml" />
