@@ -4,7 +4,10 @@
 // its own line through `article img:not([class])`, so match that selector.
 .badges img:not([class]) {
   display: inline-block;
-  max-inline-size: none;
+  max-inline-size: 100%;
+  // Keep the reserved space when a status badge changes its text.
+  block-size: 20px;
+  object-fit: contain;
   margin: 0;
   border-radius: 0;
 }
