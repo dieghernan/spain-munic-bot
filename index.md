@@ -41,11 +41,11 @@ May 17, 2022.
 
 Example: buildings in Málaga grouped by construction period.
 
-[![Buildings in Málaga colored by construction period, with a locator map of Spain.]({{ '/assets/img/sample.png' | relative_url }}){: width="2100" height="2100"}]({{ '/assets/img/sample.png' | relative_url }}){: data-photoswipe="image"}
+[![Buildings in Málaga colored by construction period, with a locator map of Spain.]({{ '/assets/img/sample-small.png' | relative_url }}){: width="1400" height="1400"}]({{ '/assets/img/sample.png' | relative_url }}){: data-photoswipe="image"}
 
 ## Project journey
 
-[![Map of municipalities visited by the bot: 7,536 of 7,608, or 99.05%, in the saved project record.]({{ '/assets/img/journey-small.webp' | relative_url }}){: width="1200" height="1200" loading="lazy"}]({{ '/assets/img/journey.png' | relative_url }}){: data-photoswipe="image"}
+[![Map of municipalities visited by the bot: 7,536 of 7,608, or 99.05%, in the saved project record.]({{ '/assets/img/journey-small.webp' | relative_url }}){: width="800" height="800" loading="lazy"}]({{ '/assets/img/journey.png' | relative_url }}){: data-photoswipe="image"}
 
 Browse the [generated-map records](https://github.com/dieghernan/spain-munic-bot/blob/main/assets/datalog.csv).
 
