@@ -7,8 +7,6 @@
   display: inline-block;
   inline-size: max(1em, 16px);
   block-size: max(1em, 16px);
-  // Centered on the 1em icons next to it.
-  vertical-align: calc((1em - max(1em, 16px)) / 2 - 0.125em);
   background: url("../img/orcid.svg") center / contain no-repeat;
   forced-color-adjust: none;
 }
